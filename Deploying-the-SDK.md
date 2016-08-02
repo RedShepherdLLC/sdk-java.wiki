@@ -2,7 +2,9 @@ To deploy the SDK to be used with Maven, the files need to be released to the Ce
 
 Steps taken:
 1. Created a ticket with Sonatype
+
 2. Deploy artifact to OSSRH (hidden from the public)
+
 3. Release artifact to the Central Repository (visible to the public)
 
 # Deploying New Versions
