@@ -9,4 +9,13 @@ Steps taken:
 3. Release artifact to the Central Repository (visible to the public)
 
 # Deploying New Versions
-For future releases, the artifacts only need to be redeployed and released. We deploy with Apache Maven. To do so via the IntelliJ IDE, open up the _Maven Projects_ sidebar via View -> Tool Windows -> Maven Projects. 
+For future releases, the artifacts only need to be redeployed and released. We deploy with Apache Maven. To do so via the IntelliJ IDE, open up the _Maven Projects_ sidebar via View -> Tool Windows -> Maven Projects. Under Lifecycles, there will be list of _phases_ that need to be run before deployment.
+
+## Lifecycle Phases
+### clean
+Removes most files/folders in `target/`
+
+### validate
+Inspects the build
+
+### compile
