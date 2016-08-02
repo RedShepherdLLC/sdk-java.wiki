@@ -8,7 +8,7 @@ Steps taken:
 
 3. Release artifact to the Central Repository (visible to the public)
 
-# Deploying New Versions
+# Publishing New Versions of the Code
 For future releases, the artifacts only need to be redeployed and released. We deploy with Apache Maven. To do so via the IntelliJ IDE, open up the _Maven Projects_ sidebar via View -> Tool Windows -> Maven Projects. Under Lifecycles, there will be list of _phases_ that need to be run before deployment.
 
 ## Lifecycle Phases
@@ -34,3 +34,7 @@ Signs the artifacts with an OpenPGP key. This requires the installation of [The 
 Installs our packaged artifacts to a set local repository on the machine.
 
 ### site
+Generates reports based on specified attributes in `pom.xml`.
+
+### deploy
+Deploys the artifact to OSSRH by creating a staging repository, and upon success closes the staging repository and by default will release the artifacts to the Central Repository. It may take up to two hours for project to appear upon search.
