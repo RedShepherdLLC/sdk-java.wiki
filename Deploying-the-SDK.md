@@ -25,7 +25,7 @@ Creates `.class` files out of the code.
 Runs any tests on our code from `src/test/java` if there are any.
 
 ### package
-Generates `.jar`, `javadoc.jar`, and `sources.jar` files with other necessary files.
+Generates `.jar`, `javadoc.jar`, and `sources.jar` files along with other necessary files.
 
 ### verify
 Signs the artifacts with an OpenPGP key. This requires the installation of [The GNU Privacy Guard](https://www.gnupg.org/) and will ask for a passphrase to unlock your secret key. Our public key should be published on http://keyserver.ubuntu.com/, a hosting service for public keys. Key IDs are always the last 16 bytes of the public key.
