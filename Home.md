@@ -1,5 +1,6 @@
 We're available on Maven!
 # Adding our Maven Dependency
+Add this dependency to your list of dependencies in your `pom.xml`:
 
     <dependency>
         <groupId>com.redshepherd</groupId>
