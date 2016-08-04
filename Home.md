@@ -18,7 +18,7 @@ Config objects are passed in as parameters to ChargeBuilder objects.
     ChargeBuilder chargeBuilder = new ChargeBuilder(config)
                     .account("4111111111111111")
                     .cardHolderName("John Doe")
-                    .amount(random.nextInt(500)
+                    .amount(500)
                     .avsZip("60603")
                     .expDate("072018")
                     .cvv("123");
