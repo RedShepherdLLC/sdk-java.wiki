@@ -1,4 +1,4 @@
-Our project is available via Maven!
+We're on Maven!
 # Adding our Maven Dependency
 
     <dependency>
