@@ -1,4 +1,5 @@
 Our project is available via Maven!
+
     <dependency>
         <groupId>com.redshepherd</groupId>
         <artifactId>RedPay</artifactId>
