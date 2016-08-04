@@ -32,5 +32,5 @@ To check for a successful transaction, call its `getResponseCode()` method. It s
     if (chargeResponse.getResponseCode().equals("A")) {
         // Approved transaction
     } else {
-        // Transaction failed to be processed
+        // Transaction failed
     }
