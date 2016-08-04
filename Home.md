@@ -29,4 +29,8 @@ To process a charge, call its `create()` method. It returns a `RedPayResponse` o
 
 To check for a successful transaction, call its `getResponseCode()` method. It should return `A` for approved transactions. The `getText()` method provides additional details about the response code if desired.
 
-    System.out.println("Charge Status: " + chargeResponse.getResponseCode());
+    if (chargeResponse.getResponseCode().equals("A")) {
+        // Approved transaction
+    } else {
+        // Transaction failed to be processed
+    }
